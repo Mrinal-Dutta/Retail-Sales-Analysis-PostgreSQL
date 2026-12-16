@@ -141,4 +141,4 @@ This project demonstrates how PostgreSQL can be used to clean, organize, and ana
 ---
 
 ## Author
-Shakthi Sharma
+Mrinal Dutta
